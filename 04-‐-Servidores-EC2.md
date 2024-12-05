@@ -61,7 +61,7 @@ Servidores EC2
 
 # Instâncias Reservadas 
 
-As Reserved Instance são instancias contradas por um período de tempo pré determinado, possibilitando valores melhores de contratação, e se dividem em duas opções:
+As Reserved Instance são instancias contradas por um período de tempo pré determinado (1 a 3 anos), possibilitando valores melhores de contratação, e se dividem em duas opções:
 
 ## Standard
 
@@ -72,3 +72,20 @@ As Reserved Instance são instancias contradas por um período de tempo pré det
 
 - versão um pouco mais cara
 - mais opções de mudanças, como Sistema Operacional, família do tipo da instância, além das opções presentes na Standard 
+
+
+# Os tipos de Saving Plans
+
+## Compute Plans
+
+- Contratos de 1 a 3 anos
+- Planos para Fargate, Lambda e EC2
+- Disponível para qualquer região,  família de Tipo de instância, tamanho, sistema operacional
+
+## EC2 Plans
+
+- Contratos de 1 a 3 anos
+- Restrito ao serviço EC2
+- Precisa selecionar Região e família do tipo de instância 
+- Liberado para qualquer tamanho e sistema operacional 
+
