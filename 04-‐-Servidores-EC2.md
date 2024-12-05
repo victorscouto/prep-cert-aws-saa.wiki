@@ -58,3 +58,17 @@ Servidores EC2
 - Cobrança por segundos
 - Mínimo de cobrança: 1 minuto 
 
+
+# Instâncias Reservadas 
+
+As Reserved Instance são instancias contradas por um período de tempo pré determinado, possibilitando valores melhores de contratação, e se dividem em duas opções:
+
+## Standard
+
+- versão mais econômica 
+- opções de mudanças menos flexíveis, como mudar Zona de Disponibilidade, Tipo da Instância e Tipo de Rede
+
+## Convertible
+
+- versão um pouco mais cara
+- mais opções de mudanças, como Sistema Operacional, família do tipo da instância, além das opções presentes na Standard 
