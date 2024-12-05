@@ -33,3 +33,21 @@ Servidores EC2
 
 - Planos com precificação sob-medida
 - Orçamento para planos de uso por período previamente estimado
+
+
+# Período de cobrança no serviço EC2
+
+## Imagens comerciais
+
+- Máquinas com sistemas operacionais Windows, Red Hat, SUSE, etc
+- Versões que sejam Enterprise edition 
+- Cobrança por hora
+- Mínimo de cobrança: 1 hora
+- Exemplos: 10 minutos ativo = cobrado por 1 hora, 1h10 minutos ativo = cobrado por 2 horas
+
+## Imagens Linux
+
+- Máquinas com sistemas operacionais Linux versão AWS, Ubuntu, etc
+- Versões que sejam comunity edition
+- Cobrança por segundos
+- Mínimo de cobrança: 1 minuto
