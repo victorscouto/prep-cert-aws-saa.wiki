@@ -51,3 +51,10 @@ Servidores EC2
 - Versões que sejam comunity edition
 - Cobrança por segundos
 - Mínimo de cobrança: 1 minuto
+
+## Volume EBS
+
+- Disco usado para armazenar o sistema operacional ou manter os arquivos em disco  (dependendo da configuração)
+- Cobrança por segundos
+- Mínimo de cobrança: 1 minuto 
+
