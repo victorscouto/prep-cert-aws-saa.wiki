@@ -89,3 +89,18 @@ As Reserved Instance são instancias contradas por um período de tempo pré det
 - Precisa selecionar Região e família do tipo de instância 
 - Liberado para qualquer tamanho e sistema operacional 
 
+
+# Ciclos de vida das instâncias e seus estados
+
+## Estados possíveis para sua instância 
+
+- Pending
+- Running
+- Rebooting
+- Stopping
+- Stopped
+- Hibernating (depende do tipo de instância)
+- Shuting Down
+- Terminated
+
+<elaborar desenho com ciclo de vida>
