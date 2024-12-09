@@ -104,3 +104,13 @@ As Reserved Instance são instancias contradas por um período de tempo pré det
 - Terminated
 
 <elaborar desenho com ciclo de vida>
+
+
+# Placement Group: Agrupamento de máquinas 
+
+Organização de máquinas entre zonas de Disponibilidade.
+
+- Cluster
+- Partition
+- Spread
+
